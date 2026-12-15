@@ -22,7 +22,7 @@
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=1a1a2e)](https://www.docker.com/)
 
 ## 🚀 Сейчас в работе
-[![Now building — Wisp v6.0](assets/banner-now-wisp.svg)](https://github.com/MrCECECE/Wisp)
+[![Now building — Wisp v6.1](assets/banner-now-wisp.svg)](https://github.com/MrCECECE/Wisp)
 
 [![Divider](https://capsule-render.vercel.app/api?type=rect&color=gradient,fd6116,a014e0&height=2&section=footer)](https://github.com/MrCECECE)
 
