@@ -1,16 +1,17 @@
-[![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient,fd6116,a014e0&height=300&section=header&text=CECECE&fontSize=70&fontAlignY=35&animation=twinkling&fontColor=ffffff)](https://github.com/MrCECECE)
+[![Header](assets/banner-hero-aurora.svg)](https://github.com/MrCECECE)
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3500&pause=800&color=fd6116&center=true&vCenter=true&width=650&lines=Building+tools+for+freedom;Python+%7C+C%2B%2B+%7C+Kotlin;Open+Source+%26+Privacy;Network+Engineering" alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3500&pause=800&color=fd6116&center=true&vCenter=true&width=650&lines=Python+%7C+C%2B%2B+%7C+Kotlin;Open+Source+%26+Privacy;Network+Engineering" alt="Typing SVG">
   </a>
 </p>
 
 ## 🔭 Избранные проекты
 | Проект | Описание | Статус |
 |--------|----------|--------|
-| [**✨ Wisp**](https://github.com/MrCECECE/Wisp) | Легковесный сетевой инструмент на Kotlin для оптимизации соединений | 🟡 В разработке |
-| [**🛡️ VPNs**](https://github.com/MrCECECE/VPNs) | Коллекция решений для приватного и стабильного доступа к сети | 🟡 В разработке |
+| [**✨ Wisp**](https://github.com/MrCECECE/Wisp) | Легковесный сетевой инструмент на Kotlin для оптимизации соединений | 🟢 Готов |
+| [**🛡️ VPNs**](https://github.com/MrCECECE/VPNs) | Коллекция решений для приватного и стабильного доступа к сети | 🔴 Не работает |
+| [**🦡 TapirVPN**](https://github.com/MrCECECE/TapirVPN) | Автообновляемая подписка для Happ: сборка и чистка VPN-конфигов через GitHub Actions | 🟢 Работает |
 
 ## 🛠 Технологии и инструменты
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=1a1a2e)](https://www.python.org/)
@@ -20,8 +21,9 @@
 [![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white&labelColor=1a1a2e)](https://git-scm.com/)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white&labelColor=1a1a2e)](https://www.docker.com/)
 
-## 📊 Активность
-[![GitHub Streak](https://streak-stats.demolab.com?user=MrCECECE&theme=dark&hide_border=true&border=fd6116&ring=a014e0&fire=fd6116)](https://git.io/streak-stats)
+## 🚀 Сейчас в работе
+[![Now building — Wisp v6.0](assets/banner-now-wisp.svg)](https://github.com/MrCECECE/Wisp)
+
 [![Divider](https://capsule-render.vercel.app/api?type=rect&color=gradient,fd6116,a014e0&height=2&section=footer)](https://github.com/MrCECECE)
 
 ## 📬 Связь
